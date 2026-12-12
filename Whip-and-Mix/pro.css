@@ -1,0 +1,166 @@
+header{
+background-color: #F2EBE7;}
+
+ body
+ { font-family: Arial, sans-serif;
+  background-color: #FFC0CB;
+ }
+ .navbar1 {
+  background-color: #333;
+  overflow: hidden;
+   text-align: center;
+ }
+ .navbar1 a {
+   display: inline-block;
+   color: white;
+   text-align: center;
+  padding: 14px 20px;
+   text-decoration: none;
+ }
+  .navbar1 a:hover {
+  background-color: #ddd;
+   color: black;
+ }
+ .gallery1 {
+   display: flex;
+   justify-content: space-around;
+  margin-top: 20px;
+       background-color: #F2EBE7;
+
+ }
+ .img-box {
+  width: 24%;
+  border: 1px solid #ddd;
+  padding: 10px;
+   text-align: center;
+}
+.img-box img {
+ width: 300px;
+height: 300px;
+
+
+}
+figcaption {
+ text-align: center;
+}
+.img-box a{
+ color: Black;
+text-decoration: none;
+
+}
+
+.news1 {
+ display: flex;
+ justify-content: space-around;
+ margin-top: 20px;
+      background-color: #F2EBE7;
+
+}
+.img-box2 {
+ width: 24%;
+ border: 1px solid #ddd;
+ padding: 10px;
+ text-align: center;
+
+
+}
+.img-box2 img {
+ width: 300px;
+height: 300px;
+
+}
+.img-box2 a{
+ color: Black;
+text-decoration: none;
+ }
+ .font1 h2{
+ font-family: Arial, sans-serif; color: #F2EBE7;
+ }
+
+.card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  margin: 50px;
+   text-align: justify;
+  padding: 50px;
+   line-height: 1.6;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer {
+  background-color: #333;
+   color: white;
+   text-align: center;
+  padding: 20px 0;
+  width: 100%;
+}
+
+
+.login-form {
+  max-width: 400px;
+  width: 100%;
+  background-color: white;
+}
+
+  .login-form h2 {
+    margin-bottom: 20px;
+     font-size: 24px;
+     color: #333;
+  }
+
+.formgroup {
+  margin-bottom: 15px;
+}
+
+  .formgroup label {
+     display: block;
+    margin-bottom: 5px;
+     font-weight: bold;
+     color: #333;
+  }
+
+  .formgroup input {
+     width: 100%;
+     padding: 10px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     font-size: 16px;
+  }
+
+  .formgroup textarea {
+     width: 100%;
+     padding: 10px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     font-size: 16px;
+  }
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: black;
+   color: white;
+  border: none;
+  border-radius: 4px;
+   font-size: 16px;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+}
+
+  button:hover {
+     background-color: #e0a400;
+  }
+
+
+.error-msg {
+   color: red;
+   text-align: center;
+  margin-top: 15px;
+}
+.night-mode {
+  background-color: black;
+   color: white;
+
+}

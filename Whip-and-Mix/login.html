@@ -1,0 +1,200 @@
+<html lang="en">
+
+
+<head>
+
+
+<meta charset="UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Whip & Mix </title>
+
+
+<link rel="stylesheet" type="text/css" href="pro.css">
+
+
+<script src="valid.js"> </script>
+
+
+</head>
+
+
+<body class="font1">
+
+
+<header>
+
+
+ <center> <img src="Whip&Mix1.img" alt="Whipe & Mix"></center>
+
+
+ <div class="navbar1">
+
+
+  <a href="project.html">Home</a>
+
+
+  <a href="#news">News</a>
+  <a href="AboutUs.html">About</a>
+
+
+      <a href="Registration.html">Sign up</a>
+
+
+      <a href="login.html">Login</a>
+
+
+ </div>
+
+
+</header>
+
+
+        <center> <form class="login-form card" onsubmit="return validateForm2()">
+
+
+          <h2>Login</h2>
+
+
+           <div class="formgroup">
+
+
+              <label for="username">Username</label>
+
+
+              <input type="text" id="username" name="username" >
+
+
+             <span class="error-msg" id="usernameError"></span>
+
+
+           </div>
+
+
+           <div class="formgroup">
+
+
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" >
+
+
+             <span class="error-msg" id="passwordError"></span>
+
+
+           </div>
+
+
+           <button type="submit">Login</button>
+
+
+         </form></center>
+
+
+  </div>
+
+
+      <br> <br>
+
+
+<center><img src="darktheme.PNG" id="mybutton" onclick="butClick();" width="30"
+height="30  alt ="dark-mode"></center>
+
+
+<br>
+
+
+  <footer class="footer">
+
+
+    <div class="footer-content">
+
+
+      <p>&copy; 2024 Whip&Mix. All rights reserved.</p>
+    </div>
+
+
+  </footer>
+
+
+</body>
+
+
+<script
+src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+
+<script>
+
+
+  function validateForm2() {
+
+
+  var username = document.getElementById('username').value.trim();
+
+
+  var password = document.getElementById('password').value.trim();
+
+
+  document.getElementById('usernameError').innerText="";
+
+
+   document.getElementById('passwordError').innerText ="";
+
+
+   if (username === '' && password === '') {
+
+
+     document.getElementById('usernameError').innerText = 'Please enter username';
+
+
+     document.getElementById('passwordError').innerText = 'Please enter password';
+     return false;
+
+
+  }
+
+
+   else if (username === '') {
+
+
+     document.getElementById('usernameError').innerText = 'Please enter username';
+
+
+     return false;
+
+
+  }
+
+
+   else if (password === '') {
+
+
+     document.getElementById('passwordError').innerText = 'Please enter password';
+
+
+     return false;
+
+
+  }
+
+
+  else{
+
+
+     alert('LoggedIn')
+
+
+  }
+
+
+   return true;
+
+
+}
+</script>
+
+
+</html>

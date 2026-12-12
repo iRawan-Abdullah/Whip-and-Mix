@@ -1,0 +1,14 @@
+WHIP & MIX — LOCAL SETUP
+
+1. Install XAMPP (Apache + MySQL + PHP with PDO_MySQL enabled).
+2. Copy the Whip-and-Mix folder into XAMPP/htdocs.
+3. Start Apache and MySQL in XAMPP.
+4. Open http://localhost/phpmyadmin, choose Import, and import shop_setup.sql.
+5. Visit http://localhost/Whip-and-Mix/
+
+Default local connection: host 127.0.0.1, port 3306, database cakeshop_db, user root, no password.
+If your database uses other credentials, set DB_HOST, DB_PORT, DB_NAME, DB_USER and DB_PASS in your PHP environment.
+
+The 2024 code is retained in the original .html, .css, .js, .php, and cakeshop_db.sql files. The new store is the PHP pages with checkout and accounts.
+
+Note: Orders are recorded in MySQL, but no payment processor, shipping system, email notifications, or staff order-management dashboard is connected. Payment is on receipt only. Hosting needs PHP + MySQL. GitHub Pages alone cannot run these features. The legacy actions/ directory is intentionally blocked from web access by Apache .htaccess because its old classroom scripts have no authentication and are not part of the new checkout.
